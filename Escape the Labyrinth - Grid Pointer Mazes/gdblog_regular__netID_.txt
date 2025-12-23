@@ -1,0 +1,73 @@
+﻿AUTHOR- ARYA WAYAL
+
+
+PATH TO FIND THE REGULAR LABYRINTH
+
+
+(gdb) p *start
+$1 = {whatsHere = "", north = 0x0, south = 0x57f7863f76f0, east = 0x0, 
+  west = 0x0}
+(gdb) p *(start->south)
+$2 = {whatsHere = "", north = 0x57f7863f74f0, south = 0x57f7863f7830, 
+  east = 0x57f7863f7740, west = 0x0}
+(gdb) p *(start->south->east)
+$3 = {whatsHere = "", north = 0x57f7863f7600, south = 0x0, east = 0x0, 
+  west = 0x57f7863f76f0}
+(gdb) p *(start->south->east->north)
+$4 = {whatsHere = "", north = 0x0, south = 0x57f7863f7740, 
+  east = 0x57f7863f7650, west = 0x0}
+(gdb) p *(start->south->east->north->east)
+$5 = {whatsHere = "", north = 0x0, south = 0x0, east = 0x57f7863f76a0, 
+  west = 0x57f7863f7600}
+(gdb) p *(start->south->east->north->east->east)
+$6 = {whatsHere = "Spellbook", north = 0x0, south = 0x0, east = 0x0, 
+  west = 0x57f7863f7650}
+(gdb) p *(start->south->east->north->east->east->west)
+$7 = {whatsHere = "", north = 0x0, south = 0x0, east = 0x57f7863f76a0, 
+  west = 0x57f7863f7600}
+(gdb) p *(start->south->east->north->east->east->west->west)
+$8 = {whatsHere = "", north = 0x0, south = 0x57f7863f7740, 
+  east = 0x57f7863f7650, west = 0x0}
+(gdb) p *(start->south->east->north->east->east->west->west->south)
+$9 = {whatsHere = "", north = 0x57f7863f7600, south = 0x0, east = 0x0, 
+  west = 0x57f7863f76f0}
+(gdb) p *(start->south->east->north->east->east->west->west->south->west)
+$10 = {whatsHere = "", north = 0x57f7863f74f0, south = 0x57f7863f7830, 
+  east = 0x57f7863f7740, west = 0x0}
+(gdb) p *(start->south->east->north->east->east->west->west->south->west->south)
+$11 = {whatsHere = "", north = 0x57f7863f76f0, south = 0x57f7863f7970,
+east = 0x57f7863f7880, west = 0x0}   
+ (gdb) p *(start->south->east->north->east->east->west->west->south->west->south->east)                                       
+$12 = {whatsHere = "", north = 0x0, south = 0x57f7863f79c0, east = 0x0, 
+  west = 0x57f7863f7830}
+(gdb) p *(start->south->east->north->east->east->west->west->south->west->south->east->south)
+$13 = {whatsHere = "", north = 0x57f7863f7880, south = 0x0, 
+  east = 0x57f7863f7a10, west = 0x0}
+(gdb) p *(start->south->east->north->east->east->west->west->south->west->south->east->south->east)
+$14 = {whatsHere = "", north = 0x57f7863f78d0, south = 0x0, 
+  east = 0x57f7863f7a60, west = 0x57f7863f79c0}
+(gdb) p *(start->south->east->north->east->east->west->west->south->west->south->east->south->east->north)
+$15 = {whatsHere = "", north = 0x57f7863f7790, south = 0x57f7863f7a10, 
+  east = 0x0, west = 0x0}
+(gdb) p *(start->south->east->north->east->east->west->west->south->west->south->east->south->east->north->north)
+$16 = {whatsHere = "", north = 0x0, south = 0x57f7863f78d0, 
+  east = 0x57f7863f77e0, west = 0x0}
+(gdb) p *(start->south->east->north->east->east->west->west->south->west->south->east->south->east->north->north->east)
+$17 = {whatsHere = "Potion", north = 0x0, south = 0x0, east = 0x0, 
+  west = 0x57f7863f7790}
+(gdb) p *(start->south->east->north->east->east->west->west->south->west->south->east->south->east->north->north->east->west)
+$18 = {whatsHere = "", north = 0x0, south = 0x57f7863f78d0, 
+  east = 0x57f7863f77e0, west = 0x0}
+(gdb) p *(start->south->east->north->east->east->west->west->south->west->south->east->south->east->north->north->east->west->south)
+$19 = {whatsHere = "", north = 0x57f7863f7790, south = 0x57f7863f7a10, 
+  east = 0x0, west = 0x0}
+(gdb) p *(start->south->east->north->east->east->west->west->south->west->south->east->south->east->north->north->east->west->south->south)
+$20 = {whatsHere = "", north = 0x57f7863f78d0, south = 0x0, 
+  east = 0x57f7863f7a60, west = 0x57f7863f79c0}
+(gdb) p *(start->south->east->north->east->east->west->west->south->west->south->east->south->east->north->north->east->west->south->south->east)
+$21 = {whatsHere = "", north = 0x57f7863f7920, south = 0x0, east = 0x0, 
+  west = 0x57f7863f7a10}
+(gdb) p *(start->south->east->north->east->east->west->west->south->west->south->east->south->east->north->north->east->west->south->south->east->north)
+$22 = {whatsHere = "Wand", north = 0x0, south = 0x57f7863f7a60, east = 0x0, 
+  west = 0x0}
+(gdb)

@@ -1,0 +1,29 @@
+﻿AUTHOR- ARYA WAYAL
+
+PATH TO FIND TWISTY LABYRINTH
+
+(gdb) p *start
+$1 = {whatsHere = "", north = 0x597cf58add70, south = 0x597cf58add20, 
+  east = 0x597cf58adbe0, west = 0x0}
+(gdb) p *(start->east)
+$2 = {whatsHere = "", north = 0x597cf58adb90, south = 0x0, 
+  east = 0x597cf58ad3e0, west = 0x0}
+(gdb) p *(start->east->north)
+$3 = {whatsHere = "Wand", north = 0x597cf58add70, south = 0x597cf58adbe0, 
+  east = 0x597cf58adb40, west = 0x597cf58ade50}
+(gdb) p *(start->east->north->east)
+$4 = {whatsHere = "Potion", north = 0x597cf58adb90, south = 0x597cf58ade50, 
+  east = 0x597cf58adc30, west = 0x0}
+(gdb) p *(start->east->north->east->south)
+$5 = {whatsHere = "", north = 0x0, south = 0x597cf58adea0, 
+  east = 0x597cf58adb90, west = 0x597cf58adb40}
+(gdb) p *(start->east->north->east->south->south)
+$6 = {whatsHere = "", north = 0x0, south = 0x597cf58adcd0, 
+  east = 0x597cf58ade50, west = 0x597cf58adc80}
+(gdb) p *(start->east->north->east->south->south->west)
+$7 = {whatsHere = "", north = 0x597cf58add70, south = 0x0, 
+  east = 0x597cf58adad0, west = 0x597cf58adea0}
+(gdb) p *(start->east->north->east->south->south->west->east)
+$8 = {whatsHere = "Spellbook", north = 0x597cf58adc80, south = 0x0, 
+  east = 0x0, west = 0x0}
+(gdb)

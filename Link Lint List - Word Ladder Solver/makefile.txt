@@ -1,0 +1,40 @@
+
+build:
+	rm -f word_ladder.exe
+	gcc -Wall main.c -o word_ladder.exe
+
+run:
+	./word_ladder.exe
+
+valgrind:
+	rm -f word_ladder.exe
+	gcc -Wall -g main.c -o word_ladder.exe
+	valgrind -s --tool=memcheck --leak-check=yes --track-origins=yes ./word_ladder.exe
+run_quiet:
+	./word_ladder.exe -q
+
+run_sample_dict:
+	./word_ladder < sampleDict.txt
+
+run_simple3:
+	./word_ladder < simple3.txt
+
+run_simple4:
+	./word_ladder < simple4.txt
+
+run_simple5:
+	./word_ladder < simple5.txt
+
+run_fast:
+	./word_ladder.exe -f
+
+run_debug:
+	./word_ladder.exe -d
+
+run_logging:
+	./word_ladder.exe -l
+
+clean:
+	rm -f *.exe
+
+
